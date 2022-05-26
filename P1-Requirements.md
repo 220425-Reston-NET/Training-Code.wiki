@@ -7,11 +7,11 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 ## Functionality:
 * Add a new customer
 * Search for a customer
-* Place orders to store locations for customers
+* View location inventory
+* Place orders to store locations for customers (bonus)
 * View order history of customer
 * View order history of location
-* View location inventory
-* The manager should be able to replenish inventory
+* Replenish inventory
 
 ## Additional requirements:
 * Exception Handling
