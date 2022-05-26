@@ -18,23 +18,19 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 * Input validation
 * Logging (useful ones)
 * At least 20 unit tests w/ 50% or above code coverage (BL must be tested as well)
-* Use Moq for testing
 * Data should be persisted, (no data should be hard coded)
-* You should use PostgreSQL DB
-  * This is debatable at the moment, for now do it on SQL Server
-* WebApp should be deployed using Azure App Services
-* A CI/CD pipeline should be established using Github actions
+* WebApp should be deployed using AWS Services
+* A CI/CD pipeline should be established using AWS CodePipeline
 * DB structure should be 3NF
 * Should have an ER Diagram
 * Code should have xml documentation
 
 Tech Stack:
 * C#
-* PostgreSQL DB (maybe)
+* MS Sql Server DB
 * ADO.NET
 * Xunit
-* Moq
-* Serilog or Nlog
-* Azure 
-* Azure DevOps
+* Serilog
+* AWS
+* AWS Codepipeline
 * ASP.NET webapi
