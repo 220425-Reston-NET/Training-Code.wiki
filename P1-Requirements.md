@@ -18,6 +18,7 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 * Input validation
 * Logging (useful ones)
 * At least 20 unit tests
+* Have a working code analysis
 * Data should be persisted, (no data should be hard coded)
 * WebApp should be deployed using AWS Services
 * A CI/CD pipeline should be established using AWS CodePipeline
